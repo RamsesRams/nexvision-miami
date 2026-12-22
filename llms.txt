@@ -7,17 +7,25 @@
 - Languages: Spanish and English
 - For fitness coaches, trainers and nutritionists, the sister brand is NexMind (https://nexmindacademy.com/)
 
-## Pages
+## Pages in English
 
-- [NexVision, English](https://nexvision.miami/en/): services, work, method, cybersecurity and contact.
-- [NexVision, español](https://nexvision.miami/): servicios, trabajos, método, ciberseguridad y contacto.
+- [Home](https://nexvision.miami/en/): NexVision, a Miami agency: video and ads, websites and apps, AI agents and cybersecurity in one team. Get a full audit of your business.
+- [Video and content](https://nexvision.miami/en/video-and-content/): Shoots, documentaries, events, reels and branding in Miami, with cinema cameras and a plan behind them. One team films, edits and turns it into content that sells.
+- [Advertising](https://nexvision.miami/en/advertising/): Instagram, Facebook, Google and TikTok campaigns run by an ads specialist: one per goal, ads filmed by our own team and results measured by sales.
+- [Websites and Google](https://nexvision.miami/en/websites-and-google/): Fast websites, online stores and custom apps in Miami. Ranking on Google and ChatGPT, Google Business profiles and every review answered.
+- [AI agents](https://nexvision.miami/en/ai-agents/): AI agents that answer, book and follow up on Instagram, WhatsApp, your website and the phone, connected to your calendar, email and CRM.
+- [Cybersecurity](https://nexvision.miami/en/cybersecurity/): We test your website, store, email, accounts and Wi-Fi the way an attacker would, with written permission. Every flaw comes with its proof and its fix.
+- [Audit and assessment](https://nexvision.miami/en/audit/): An audit of your whole business: brand, competitors, social media, ads, search, website and security. Or an assessment of your website and security, from the outside.
 
-## Services
+## Páginas en español
 
-- **Digital growth**: Marketing strategy, competitor research and a plan for each line of business. Brand and visual identity. Cinematic content: shoots, events, documentaries, reels and carousels. Meta and Google ads: one campaign per goal, measured by sales, with a calendar so no season catches you without ads. Google Business profiles and every review answered, good or bad. Collaborations with creators, athletes and brands, with a plan behind them. Ranking on search engines and AI assistants.
-- **Websites, stores & apps**: Fast websites built to turn visits into customers. Online stores, subscriptions and the whole path to payment. Custom apps for iPhone and Android. Dashboards and internal systems built for your business.
-- **Artificial intelligence**: AI agents that answer your customers on Instagram, WhatsApp, your website or the phone. Integrations with your email, calendar, CRM, store and ads. Automations: alerts, reports, follow-ups and bookings. With limits and permissions: they only do what your business allows.
-- **Cybersecurity**: Security review of your website, store and WordPress. Nobody can send emails pretending to be your company. Who gets into your accounts, your domain and your apps. Monthly monitoring: downtime, unauthorized changes and leaked passwords.
+- [Inicio](https://nexvision.miami/): NexVision, agencia en Miami: vídeo y anuncios, webs y apps, agentes de IA y ciberseguridad en un solo equipo. Pide la auditoría de tu negocio.
+- [Vídeo y contenido](https://nexvision.miami/video-y-contenido/): Rodajes, documentales, eventos, reels y marca en Miami, con cámaras de cine y un plan detrás. El mismo equipo graba, edita y lo convierte en contenido que vende.
+- [Publicidad](https://nexvision.miami/publicidad/): Campañas en Instagram, Facebook, Google y TikTok con un trafficker al mando: una por objetivo, anuncios grabados por nuestro equipo y resultados medidos por ventas.
+- [Webs y Google](https://nexvision.miami/webs-y-google/): Webs rápidas, tiendas online y apps a medida en Miami. Posicionamiento en Google y en ChatGPT, fichas de Google y reseñas contestadas.
+- [Agentes de IA](https://nexvision.miami/agentes-de-ia/): Agentes de IA que responden, agendan y hacen seguimiento en Instagram, WhatsApp, la web y el teléfono, conectados a tu calendario, tu correo y tu CRM.
+- [Ciberseguridad](https://nexvision.miami/ciberseguridad/): Probamos tu web, tu tienda, tu correo, tus cuentas y tu wifi como lo haría un atacante, con permiso escrito. Cada fallo llega con su prueba y su arreglo.
+- [Auditoría y diagnóstico](https://nexvision.miami/auditoria/): Auditoría del negocio completo: marca, competencia, redes, anuncios, buscadores, web y seguridad. O un diagnóstico de tu web y tu ciberseguridad, desde fuera.
 
 ## Questions and answers
 
@@ -41,6 +49,12 @@ That is what we work on. First we check whether you appear when someone searches
 
 ### How much does it cost to work with NexVision?
 Scope sets the price, and it is agreed in writing before starting. There are no blocks of hours that get spent without saying on what. The first conversation is free.
+
+### What can an AI agent do for my business?
+It answers your customers on Instagram, WhatsApp, your website or the phone, at any hour. It books appointments, asks for their details and leaves them in your calendar and CRM. It only does what your business allows and flags you when a person is needed.
+
+### Does NexVision run ads on Meta, Google and TikTok?
+Yes. An ads specialist on our team plans and runs campaigns on Meta (Instagram and Facebook), Google, TikTok and the platforms where your customers are. We film the ads ourselves. There is one campaign per goal, a calendar for the whole year, and results are measured by sales and leads, not likes.
 
 ## Contact
 
