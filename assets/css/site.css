@@ -274,11 +274,20 @@ footer li a{overflow-wrap:anywhere;display:inline-block;padding:7px 0;text-decor
 /* seis enlaces no caben en una pantalla mediana: menú */
 @media(min-width:901px) and (max-width:1120px){.cab nav.escr{display:none}#lang{margin-left:auto}.menu{display:block;position:relative}.menu summary{min-height:44px;padding:0 14px;border:1.5px solid currentColor;border-radius:4px;font-size:15px;gap:10px}.cab .menu nav{display:grid;gap:0;position:absolute;right:0;top:52px;width:300px;margin:0;padding:8px 20px;background:#fff;border-radius:4px;box-shadow:0 14px 44px rgba(0,0,0,.28);font-size:18px}.menu nav a{padding:13px 0;border-bottom:1px solid var(--linea)}.menu nav a:last-child{border:0;color:var(--rojo);font-weight:600}}
 .redes{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.redes li{padding:22px 20px 26px;background:#fff;border-radius:8px;border-top:6px solid var(--rojo)}.redes h3{font:400 clamp(36px,3.4vw,52px)/.95 Bebas,Inter,sans-serif;text-transform:uppercase;margin-bottom:10px}@media(max-width:1000px){.redes{grid-template-columns:1fr 1fr}}@media(max-width:560px){.redes{grid-template-columns:1fr}.redes li{padding:18px 18px 20px}}
-@media(max-width:900px){.pared.uno .pan.on .dentro{inset:70px 16px 52px}.pared.uno .pan:not(.on) .gran{font-size:19px}.pared.uno .pan:not(.on) .dentro{inset:10px 10px auto}.pared.uno .pan:not(.on) .amp{display:none}.cuatro .pared:not(.uno){grid-template-rows:auto auto 250px}.cuatro .pared:not(.uno) .pan:not(.p3){height:clamp(350px,46svh,410px)}}
+@media(max-width:900px){.pared.uno .pan.on .dentro{inset:70px 16px 52px}.pared.uno .pan:not(.on) .gran{font-size:19px}.pared.uno .pan:not(.on) .dentro{inset:10px 10px auto}.pared.uno .pan:not(.on) .amp{display:none}.cuatro .pared:not(.uno){grid-template-rows:auto auto 274px}.cuatro .pared:not(.uno) .pan:not(.p3){height:clamp(350px,46svh,410px)}}
 .anun img{object-position:50% 72%}
 @media(max-width:1340px){.pared:not(.uno) .charl .mas{display:none}}
 .pared.uno .pan.on.pads .dentro{gap:9px;bottom:50px}
 .cabp.movil .medio{width:min(430px,38vw);height:auto;aspect-ratio:auto}.movil .anun{flex:none}.movil .anun img{flex:none;aspect-ratio:14/10}@media(max-width:860px){.cabp.movil:not(.ancho,.charla,.hoja) .medio{width:100%;aspect-ratio:auto}}
+/* cada cuadro: se toca y se entra; «Ampliar» lo agranda */
+.tapa{position:absolute;inset:0;z-index:1}.np{z-index:2;pointer-events:none;padding-bottom:14px}.pan:hover .np>span:first-child{text-decoration:none}
+.np>.pb{display:flex;gap:7px;margin-top:9px}.pb>*{pointer-events:auto;display:grid;place-items:center;min-height:38px;margin:0;padding:4px 14px;border-radius:4px;font-size:14px;font-weight:600;line-height:1.2;text-decoration:none;white-space:nowrap}
+.verp{background:#fff;color:var(--tinta);border:1.5px solid #fff}.pan:hover .verp,.verp:hover{background:var(--rojo);border-color:var(--rojo);color:#fff}.pads:hover .verp,.pads .verp:hover{background:var(--tinta);border-color:var(--tinta)}
+.pb .amp{width:auto;border:1.5px solid rgba(255,255,255,.8);background:rgba(20,22,24,.45);color:#fff}.pan:hover .pb .amp{background:rgba(20,22,24,.45);color:#fff}.pan .pb .amp:hover{background:#fff;color:var(--tinta)}
+.verp .l,.pan.on .verp .c{display:none}.pan.on .verp .l{display:block}.pan.on .verp{min-height:48px;padding:8px 22px;font-size:17px;background:var(--rojo);border-color:var(--rojo);color:#fff}.pan.pads.on .verp{background:#fff;border-color:#fff;color:var(--tinta)}.pan.pads.on .verp:hover{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.dentro{bottom:102px}.hall{bottom:102px}.pared.uno .pan.on .dentro,.pared.uno .pan.on.pads .dentro{bottom:108px}.pan.on .hall{bottom:108px}
+@media(max-width:900px){.dentro{bottom:98px}.pb>*{padding:4px 11px}.cuatro .pared:not(.uno) .pan:not(.p3){height:clamp(368px,48svh,420px)}.cuatro .pared.uno{grid-template-rows:clamp(400px,58svh,560px) 104px 104px}.pared.uno .pan:not(.on) .np{padding-top:20px}.pared.uno .pan:not(.on) .amp{display:grid}.pared.uno .pan:not(.on) .dentro{display:none}}
+@media(min-width:901px) and (max-width:1240px){.pb>*{padding:4px 10px;font-size:13px}}
 [data-s="0"]{left:0.00%}
 [data-s="1"]{left:8.57%}
 [data-s="2"]{left:17.14%}
