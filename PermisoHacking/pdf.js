@@ -111,7 +111,7 @@
     raya(y, NEGRO, 1.5); y += 4; titulo(t.registro); filas.forEach(([n, v]) => dato(n, v));
     hoja(); parrafo(t.anexo, M, ANCHO, 700, 20, NEGRO, 26); y += 6;
     t.condiciones.forEach(([n, s], i) => {
-      const l = partir(s, ANCHO - 20, 400, 9.2), alto = 16 + l.length * 12.8 + 9; cabe(alto);
+      const l = partir(s, ANCHO - 20, 400, 9.2), alto = 16 + l.length * 12.8 + 6.5; cabe(alto);
       pon(`${i + 1}`, M, y + 12, 700, 10.2); pon(n, M + 20, y + 12, 700, 10.2); l.forEach((v, j) => pon(v, M + 20, y + 26 + j * 12.8, 400, 9.2)); y += alto;
     });
     hojas.forEach((h, i) => {
