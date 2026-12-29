@@ -62,35 +62,38 @@
     }
 
     hoja();
-    x.fillStyle = NEGRO; x.fillRect(0, 0, W, 148);
+    x.fillStyle = NEGRO; x.fillRect(0, 0, W, 164);
     x.drawImage(logo, M, 32, 134, 134 * logo.naturalHeight / logo.naturalWidth);
     if (AJUSTES.borrador) {
       x.font = fuente(600, 8.6); const w = x.measureText(t.borrador).width;
       x.fillStyle = '#fff'; x.fillRect(W - M - w - 14, 24, w + 14, 17); pon(t.borrador, W - M - w - 7, 35.6, 600, 8.6);
     }
-    pon(t.titulo, M, 108, 700, 26, '#fff'); pon(t.entrada, M, 129, 400, 9.8, '#cfcfcf'); y = 152;
+    pon(t.titulo, M, 108, 700, 26, '#fff'); pon(t.formal, M, 128, 600, 10.4, '#fff'); pon(t.entrada, M, 146, 400, 9.8, '#cfcfcf'); y = 168;
 
     titulo(t.quien);
     dato(t.firmante, d.firmante); dato(t.cargo, d.cargo); dato(t.tipo, d.tipoTexto); if (d.negocio) dato(t.negocio, d.negocio);
-    ['direccion', 'telefono', 'correo'].forEach(k => dato(t[k], d[k]));
+    ['direccion', 'telefono', 'correo'].forEach(k => dato(t[k], d[k])); dato(t.regulado, d.reguladoTexto);
+    if (d.regulado !== 'no') { y += 3; parrafo(t.reguladoNota, M, ANCHO, 600, 9.4); }
     titulo(t.que);
     t.cosas.forEach(([k, n]) => casilla(!!d.cosas[k], n + (d.cosas[k] ? ':' : ''), d.cosas[k] || ''));
-    parrafo(t.queNota, M, ANCHO, 400, 9.4, T2);
+    parrafo(t.queNota, M, ANCHO, 400, 9.4, T2); y += 7;
+    dato(t.terceros, d.terceros); dato(t.excluye, d.excluye);
     titulo(t.hasta);
-    t.niveles.forEach(([k, n, r]) => casilla(d.niveles.includes(k), n, r));
+    t.niveles.forEach(([k, n, r]) => casilla(d.niveles.includes(k), n, r + (k === 'claves' && d.cuentas ? ` ${t.cuentas} ${d.cuentas}` : '')));
+    parrafo(t.hastaNota, M, ANCHO, 400, 9.4, T2);
     titulo(t.cuando);
-    dato(t.desde, d.desdeTexto); dato(t.fin, d.finTexto); dato(t.presente, d.presente);
+    dato(t.desde, d.desdeTexto); dato(t.fin, d.finTexto); dato(t.presente, d.presente); dato(t.auditor, t.auditorDato);
     parrafo(t.cuandoNota, M, ANCHO, 400, 9.4, T2);
     titulo(t.no); t.noLista.forEach(lista);
     titulo(t.pedimos); t.pedimosLista.forEach(lista);
     y += 8;
     t.bloques.forEach(([n, s]) => {
-      s = s.replace('{dias}', AJUSTES.diasBorrado);
       const l = partir(s, ANCHO - 120, 400, 9.8), nn = partir(n, 108, 700, 10.6), alto = Math.max(l.length, nn.length) * 13.8 + 12; cabe(alto);
       raya(y, RAYA); nn.forEach((v, i) => pon(v, M, y + 17 + i * 13.8, 700, 10.6)); l.forEach((v, i) => pon(v, M + 120, y + 17 + i * 13.8, 400, 9.8)); y += alto;
     });
 
-    cabe(228); y += 6; raya(y, NEGRO, 1.5); y += 10;
+    const altoFirma = partir(t.autorizo, ANCHO, 600, 11.4).length * 16 + t.casillas.reduce((n, [, s]) => n + partir(s, ANCHO - 22, 400, 9.6).length * 13.4 + 5, 0) + 160;
+    cabe(altoFirma); y += 6; raya(y, NEGRO, 1.5); y += 10;
     parrafo(t.autorizo, M, ANCHO, 600, 11.4, NEGRO, 16); y += 5;
     t.casillas.forEach(([, s]) => { const l = partir(s, ANCHO - 22, 400, 9.6); casilla(true, '', ''); y -= 19; l.forEach((v, i) => pon(v, M + 20, y + 11 + i * 13.4, 400, 9.6)); y += l.length * 13.4 + 5; });
     const f = d.firma, r = Math.min(240 / f.width, 74 / f.height), fw = f.width * r, fh = f.height * r;
@@ -99,9 +102,21 @@
     pon(t.firmaCliente, M, y + 13, 400, 9, T2);
     pon(partir(d.negocio ? d.firmante + ', ' + d.negocio : d.firmante, ANCHO, 600, 10.4)[0], M, y + 28, 600, 10.4); pon(`${t.firmado} ${d.firmadoTexto}`, M, y + 42, 400, 9.4, T2);
 
+    // Registro de la firma, y después el anexo de condiciones
+    y += 48;
+    const filas = [[t.referencia, d.id], [t.regDoc, `${t.formal}. ${t.version} ${AJUSTES.version}`], [t.regFirmante, [d.firmante, d.cargo, d.negocio].filter(Boolean).join(', ')],
+      [t.regFecha, d.firmadoTexto + (d.zona ? ` (${d.zona})` : '')], [t.regCorreo, d.comprobado ? t.regSi.replace('{correo}', d.correo).replace('{hora}', d.comprobado.horaTexto) : t.regNo.replace('{correo}', d.correo)],
+      [t.regAcepta, t.regAceptaDato], [t.regAparato, d.aparato]];
+    cabe(45 + filas.reduce((n, [, v]) => n + partir(v, ANCHO - 180, 600, 10).length * 13.6 + 7, 0)); // el registro va siempre junto
+    raya(y, NEGRO, 1.5); y += 4; titulo(t.registro); filas.forEach(([n, v]) => dato(n, v));
+    hoja(); parrafo(t.anexo, M, ANCHO, 700, 20, NEGRO, 26); y += 6;
+    t.condiciones.forEach(([n, s], i) => {
+      const l = partir(s, ANCHO - 20, 400, 9.2), alto = 16 + l.length * 12.8 + 9; cabe(alto);
+      pon(`${i + 1}`, M, y + 12, 700, 10.2); pon(n, M + 20, y + 12, 700, 10.2); l.forEach((v, j) => pon(v, M + 20, y + 26 + j * 12.8, 400, 9.2)); y += alto;
+    });
     hojas.forEach((h, i) => {
       x = h.x; letras = h.letras; raya(H - 44, RAYA);
-      pon(t.marca, M, H - 30, 400, 8.4, T2);
+      pon(`${t.marca} ${t.version} ${AJUSTES.version}`, M, H - 30, 400, 8.4, T2);
       const s = `${t.referencia} ${d.id}   ${t.pagina.replace('{n}', i + 1).replace('{t}', hojas.length)}`;
       x.font = fuente(400, 8.4); pon(s, W - M - x.measureText(s).width, H - 30, 400, 8.4, T2);
     });
