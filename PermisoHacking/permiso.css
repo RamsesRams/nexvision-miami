@@ -1,0 +1,69 @@
+@font-face{font-family:Bebas;src:url(../assets/fonts/bebas-neue-latin.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Texto;src:url(../assets/fonts/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+/* solo para el PDF */
+@font-face{font-family:Titular;src:url(recursos/SpaceGrotesk700.ttf);font-weight:700;font-display:swap}
+:root{--tinta:#0A0A0A;--rojo:#E30B0B;--rojotexto:#C40000;--vivo:#FF1717;--gris:#E9EAEA;--papel:#F6F7F7;--medio:#54585A;--linea:rgba(10,10,10,.16);--noche:#212427}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{-webkit-text-size-adjust:100%;background:var(--noche)}
+body{font:400 17px/1.55 Texto,system-ui,sans-serif;color:var(--tinta);background:var(--gris);padding-bottom:env(safe-area-inset-bottom);-webkit-font-smoothing:antialiased}
+.ancho{width:min(100% - 2*clamp(14px,4vw,32px),820px);margin-inline:auto}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--vivo);outline-offset:3px}
+header{position:relative;overflow:hidden;background:var(--noche);color:#fff;padding:max(16px,env(safe-area-inset-top)) 0 clamp(84px,13vw,120px)}
+.lluvia{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+header .ancho{position:relative}
+.arriba{display:flex;justify-content:space-between;align-items:center;margin-bottom:clamp(44px,9vw,84px)}
+.arriba img{display:block;width:150px;height:auto}
+#idioma{font:600 15px Texto,sans-serif;color:#fff;background:rgba(33,36,39,.85);border:1.5px solid #fff;border-radius:4px;min-height:44px;padding:0 16px;cursor:pointer}
+#idioma:hover{background:#fff;color:var(--tinta)}
+h1,h2{font-family:Bebas,Texto,sans-serif;font-weight:400;text-transform:uppercase;text-wrap:balance}
+h1{font-size:clamp(62px,16.5vw,124px);line-height:.88;max-width:7.2em}
+h2{font-size:clamp(34px,7vw,46px);line-height:.98;margin-bottom:20px}
+h3{font-size:19px;line-height:1.3;margin:22px 0 6px}
+#entrada{margin-top:18px;font-weight:600;font-size:clamp(18px,3.4vw,22px);line-height:1.4;max-width:30em}
+h1,#entrada{text-shadow:0 0 3px var(--noche),0 0 10px var(--noche),0 0 20px var(--noche)}
+#hoja{position:relative;margin-top:clamp(-88px,-9vw,-52px);display:grid;gap:12px}
+.ficha,.fin{background:#fff;border-radius:8px;padding:clamp(24px,5vw,44px) clamp(18px,4.6vw,44px)}
+.ficha>h3:first-child{margin-top:0}
+.aviso{background:#FFF3C9;border-radius:8px;padding:14px clamp(18px,4.6vw,44px);font-size:16px;line-height:1.45}
+.aviso b{display:block}
+.campo{display:block;margin-bottom:18px}
+.campo>span{display:block;font-weight:600;font-size:16px;line-height:1.35;margin-bottom:7px}
+input:not([type=checkbox]),select{display:block;width:100%;min-height:52px;font:400 17px Texto,sans-serif;color:var(--tinta);background:var(--papel);border:1.5px solid #7D8285;border-radius:4px;padding:10px 14px;-webkit-appearance:none;appearance:none}
+input:not([type=checkbox]):focus,select:focus{background:#fff;border-color:var(--tinta)}
+select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%230A0A0A' stroke-width='2'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;padding-right:40px}
+input::placeholder{color:#63686B}
+.dos{display:grid;gap:0 18px;align-items:end}
+.op{border:1.5px solid var(--linea);border-radius:6px;margin-bottom:8px;transition:border-color .15s,background .15s}
+.op:has(input:checked){border-color:var(--rojo);background:#FFF6F6}
+.op label{display:flex;gap:14px;align-items:flex-start;min-height:56px;padding:14px 16px;cursor:pointer;line-height:1.5}
+.op b{font-weight:600}
+input[type=checkbox]{flex:none;width:26px;height:26px;margin:0;accent-color:var(--rojo)}
+.op .detalle{margin:0 16px 16px 56px;width:calc(100% - 72px)}
+.op>.error{margin:0 16px 14px 56px}
+.nota{color:var(--medio);margin-top:14px;font-size:16px}
+ul{list-style:none}
+li{position:relative;padding:11px 0 11px 26px;border-bottom:1px solid var(--linea)}
+li:last-child{border:0;padding-bottom:0}
+li::before{content:"";position:absolute;left:0;top:23px;width:13px;height:3px;background:var(--vivo)}
+.error{color:var(--rojotexto);font-weight:600;font-size:15px;margin-top:7px}
+.mal{border-color:var(--rojotexto)!important;box-shadow:0 0 0 1px var(--rojotexto)}
+.autorizo{font-weight:600;font-size:clamp(19px,3.6vw,23px);line-height:1.35;margin-bottom:20px;text-wrap:pretty}
+.panel{position:relative;margin-top:18px;border:2px solid var(--tinta);border-radius:6px;background:#fff;height:clamp(210px,34vw,260px)}
+.panel canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+.panel span{position:absolute;left:18px;right:18px;bottom:30px;border-top:1.5px solid var(--medio);padding-top:7px;color:var(--medio);font-size:15px;pointer-events:none;user-select:none;-webkit-user-select:none}
+.boton{display:grid;place-items:center;width:100%;min-height:58px;font:600 18px/1.2 Texto,sans-serif;border-radius:4px;border:1.5px solid var(--tinta);background:#fff;color:var(--tinta);cursor:pointer;margin-top:14px;text-align:center;text-decoration:none;padding:14px 18px}
+.boton:hover{background:var(--tinta);color:#fff}
+.boton.lleno{background:var(--rojo);border-color:var(--rojo);color:#fff;margin-top:20px}
+.boton.lleno:hover{background:#B80505;border-color:#B80505}
+.boton:disabled{opacity:.6;cursor:default}
+.suelto{font:600 16px Texto,sans-serif;background:none;border:0;text-decoration:underline;text-underline-offset:4px;min-height:44px;cursor:pointer;color:var(--tinta)}
+.fin{min-height:340px}
+.fin h2{font-size:clamp(50px,12vw,84px);line-height:.9}
+.fin h2:focus{outline:none}
+.fin>p{font-size:18px}
+.pie{margin:18px 0 32px;color:var(--medio);font-size:15px;text-align:center}
+@media(min-width:620px){.dos{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+body{min-height:100svh}select{font-size:16px}.pie{text-wrap:balance}
+.fin:not(:has(.lleno)) #bajar{background:var(--rojo);border-color:var(--rojo);color:#fff;margin-top:24px}.fin:not(:has(.lleno)) #bajar:hover{background:#B80505;border-color:#B80505}
