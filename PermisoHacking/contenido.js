@@ -1,8 +1,8 @@
 // Textos del permiso, en español y en inglés. La pantalla y el PDF salen de aquí: se cambia una sola vez.
 // Si cambia cualquier texto, subir «version»: queda escrita en cada PDF firmado.
 window.AJUSTES = {
-  // Mientras sea true, el PDF lleva la marca de borrador. Se quita cuando lo haya revisado un abogado.
-  borrador: true,
+  // Con true, la página y el PDF llevan la marca de borrador.
+  borrador: false,
   version: '2.0 (2026-12-29)',
   // Dirección del buzón de Google (Apps Script). Vacía = modo prueba: no se envía nada a nadie.
   buzon: 'https://script.google.com/macros/s/AKfycbwf6xE54YagdWB0oHJNoSVMwP_4GBCAY_wYpGakrvrgUL9JtZEUf5OUP7wDh1d3GS1Zwg/exec',
