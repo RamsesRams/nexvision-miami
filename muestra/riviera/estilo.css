@@ -79,12 +79,17 @@ form .d{display:grid;gap:20px;align-content:end}label{font-weight:750;display:gr
 .mata{position:absolute;right:96px;top:52px;width:210px;color:#07304f;transform:scale(2.4) rotate(-14deg);opacity:0;pointer-events:none}.ya .mata{transform:rotate(-14deg);opacity:.85;transition:transform .22s cubic-bezier(.6,0,1,.5),opacity .05s}
 .est{min-height:1.6em;font-weight:750;max-width:1160px;margin:34px auto 0;font-size:21px}
 footer{padding:50px 3.6vw 46px;color:#fff;display:flex;justify-content:space-between;gap:40px;align-items:end;flex-wrap:wrap;font-size:17px}footer img{width:210px;margin-bottom:14px}.otras{max-width:44ch}.otras a{text-decoration:underline;text-underline-offset:3px}
+/* idioma */
+nav{margin-left:auto}.idi{display:flex;gap:4px;margin-left:26px}.idi>*{width:44px;height:44px;display:grid;place-items:center;font-weight:800;font-size:15px;border-radius:50%;background:#063a5766}.idi a:hover{background:#063a57bb}.idi b{background:var(--sol);color:var(--noche)}
 @media(max-width:860px){body{font-size:18px}header{inset:20px 20px auto}header img{width:148px}nav a:not(:last-child){display:none}h1{font-size:min(17.4vw,11svh);left:16px;bottom:auto;top:86px}.abajo{left:20px;right:20px;bottom:28px;flex-direction:column;align-items:flex-start;gap:18px;text-shadow:0 1px 12px #07304faa}.boton{text-shadow:none}.abajo p{max-width:none}
 .agua{height:150svh;min-height:1080px}.agua h2{font-size:12.4vw}.hero:after{inset:58% 0 0;background:linear-gradient(#063a5700,#063a57dd 78%)}.copia{width:43vw;padding:8px 8px 5px}.copia span{font-size:26px}
 .viaje{height:430vh}.viaje h2{top:74px;left:18px;font-size:12.2vw}.pase{grid-template-columns:1fr;grid-template-rows:1fr 27%;width:86vw;margin-left:-43vw;height:66svh;top:22svh}.pase .g{border-radius:22px 22px 0 0;padding:24px;clip-path:none;border-bottom:3px dashed #07304f66}.pase .r{border-radius:0 0 22px 22px;padding:18px 24px;clip-path:none;margin:0;align-content:center;grid-template-columns:auto 1fr;gap:20px;align-items:center;transform-origin:0 0}.pase .r i{height:52px}.pase h3{font-size:10.2vw}.pase p{padding-right:4vw}.pase .g:after{width:66%;right:-26%;bottom:-16%}
 .post h2{padding:0 18px;font-size:15.6vw;max-width:none}.post p{padding:0 20px}.gira{height:470px}.pt{width:236px;height:306px;margin:-153px 0 0 -118px}.la{border-width:9px}.la em{font-size:41px}.la.r{font-size:18px;padding:16px}
 .pam{grid-template-columns:1fr;padding:30px 20px 100px;gap:40px}.disco{margin:0 -22vw 0 6vw}.pam h2{font-size:11.4vw}.pam p{font-size:19px}
 .correo{padding:80px 14px 60px}.correo h2{font-size:15.6vw;padding:0 6px;margin-bottom:34px}form{grid-template-columns:1fr;padding:22px;gap:26px}textarea{min-height:230px;border-right:0;padding-right:96px;font-size:36px}.sello{right:20px;top:18px;width:86px;height:104px}.mata{right:40px;top:30px;width:160px}footer{padding:40px 20px 36px}.est{padding:0 6px}}
+@media(max-width:860px){.idi{margin-left:12px}.idi>*{width:40px;height:40px}}
+/*@en*/
+:lang(en) .pase h3{text-wrap:balance}@media(min-width:861px){:lang(en) h1{font-size:min(8.7vw,21svh)}}@media(max-width:860px){:lang(en) .viaje h2{font-size:10.1vw}}@media(max-width:385px){header img{width:112px}header nav{font-size:15px}.idi{margin-left:9px}}/*@*/
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 
 .e1.e1.e1.e1.e1{--c:#8fe0e4;--s:#fff3b0}

@@ -12,4 +12,4 @@ addEventListener('pointerdown', () => document.querySelectorAll('video[data-v]')
 /* 0 cuando la sección pegada empieza, 1 cuando acaba */
 const avance = e => { const r = e.getBoundingClientRect(); return tope(-r.top / Math.max(1, r.height - innerHeight)) };
 const cerca = (e, m = .3) => { const r = e.getBoundingClientRect(); return r.bottom > -innerHeight * m && r.top < innerHeight * (1 + m) };
-document.querySelectorAll('form').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); f.dispatchEvent(new Event('mandado')); const s = f.querySelector('[role=status]') || document.querySelector('[role=status]'); s.textContent = 'Esto es una muestra: todavía no se envía nada.' }));
+document.querySelectorAll('form').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); f.dispatchEvent(new Event('mandado')); const s = f.querySelector('[role=status]') || document.querySelector('[role=status]'); s.textContent = document.documentElement.lang === 'en' ? 'This is a sample: nothing is sent yet.' : 'Esto es una muestra: todavía no se envía nada.' }));

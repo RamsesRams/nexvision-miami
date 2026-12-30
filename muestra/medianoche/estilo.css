@@ -72,10 +72,15 @@ header img{width:180px}nav{display:flex;gap:34px;font-weight:550}nav a{transitio
 label{display:grid;gap:4px;color:var(--oro)}input,select{background:#0000;border:0;border-bottom:2px solid #f5f0e877;color:#fff;font:500 28px "Schibsted Grotesk";padding:10px 0;border-radius:0;width:100%;transition:border-color .3s,text-shadow .3s}input:focus,select:focus{outline:0;border-color:#fff;text-shadow:0 0 18px #ffe3a8}select option{color:#000}form .boton{justify-self:start}[role=status]{min-height:1.5em}
 .fog{position:fixed;inset:0;z-index:20;background:#fff;opacity:0;pointer-events:none}.fog.ya{animation:f .9s ease-out}@keyframes f{0%{opacity:.96}100%{opacity:0}}
 footer{position:relative;padding:0 3.4vw 46px;display:flex;justify-content:space-between;gap:40px;align-items:end;flex-wrap:wrap;font-size:17px}footer img{width:210px;margin-bottom:16px}.otras{max-width:44ch;color:#bfb7a8}.otras a{text-decoration:underline;text-underline-offset:3px}
+/* idioma */
+nav{margin-left:auto}.idi{display:flex;margin-left:26px}.idi>*{font:400 40px/1 "Six Caps";letter-spacing:.04em;padding:6px 8px;color:#c3a566;transition:color .3s,text-shadow .3s}.idi b,.idi a:hover{color:#fff;text-shadow:0 0 18px #ffe3a8,0 0 4px #ffe3a8}
 @media(max-width:760px){body{font-size:18px}header{inset:20px 20px auto}header img{width:146px}nav a:not(:last-child){display:none}
 .noche h1{font-size:min(52vw,24svh);left:18px;bottom:84px}.pista{left:20px;right:auto;bottom:30px;text-align:left;max-width:30ch;font-size:16px}.copias{right:18px;bottom:96px}.copias canvas{width:112px;border-width:6px 6px 20px}
 .faros .tx{grid-template-columns:1fr;gap:30px}.faros h2{font-size:41vw}.boton{justify-self:start}.rollo{height:62svh;margin-top:-31svh}.cred h2{font-size:42vw}
 .pam{padding-top:62svh}.pam video{width:100%;height:78svh;-webkit-mask:linear-gradient(#000 60%,#0000);mask:linear-gradient(#000 60%,#0000)}.pam div.t{padding:0 20px 80px}.pam h2{font-size:27vw}.cita{grid-template-columns:1fr;padding:100px 20px 80px;gap:44px}.cita h2{font-size:50vw}.foco{width:110vw}.foco.i{left:0}.foco.d{left:100%}footer{padding:0 20px 40px}}
+@media(max-width:760px){.idi{margin-left:12px}.idi>*{padding:6px 7px}}
+/*@en*/
+@media(min-width:761px){:lang(en) .cita h2{font-size:min(23.5vw,56svh);white-space:nowrap}}@media(max-width:385px){header img{width:112px}header nav{font-size:15px}.idi{margin-left:9px}}/*@*/
 @media(prefers-reduced-motion:reduce){.fog.ya{animation:none}.telon{display:none}}
 
 .e1.e1.e1.e1.e1{--a:.766}
